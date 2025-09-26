@@ -1,0 +1,134 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.dashboard {
+  width: 250px;
+  padding: 20px;
+  background-color: var(--dashboard-bg);
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.map-container {
+  flex-grow: 1;
+  height: 100%;
+}
+
+.app-header {
+  background-color: var(--header-bg);
+  padding: 10px 20px;
+  color: var(--header-text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
+.theme-toggle {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.theme-toggle:hover {
+  background-color: var(--button-hover-bg);
+}
+
+.connection {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  background-color: red;
+}
+
+.connection.connected .status-dot {
+  background-color: #4caf50;
+}
+
+.connection.disconnected .status-dot {
+  background-color: red;
+}
+
+.counts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.count-item {
+  background-color: var(--count-bg);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.count-item.healthy {
+  border-left: 5px solid #4caf50;
+}
+
+.count-item.ghost {
+  border-left: 5px solid #f44336;
+}
+
+.update-info {
+  background-color: var(--count-bg);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+/* Light Theme Variables */
+.App.light {
+  --background-color: #f0f0f0;
+  --text-color: #222;
+  --dashboard-bg: #fff;
+  --header-bg: #1976d2;
+  --header-text: #fff;
+  --button-bg: #1976d2;
+  --button-text: #fff;
+  --button-hover-bg: #1565c0;
+  --count-bg: #e3f2fd;
+}
+
+/* Dark Theme Variables */
+.App.dark {
+  --background-color: #121212;
+  --text-color: #eee;
+  --dashboard-bg: #1e1e1e;
+  --header-bg: #0d47a1;
+  --header-text: #fff;
+  --button-bg: #0d47a1;
+  --button-text: #fff;
+  --button-hover-bg: #1565c0;
+  --count-bg: #263238;
+}
